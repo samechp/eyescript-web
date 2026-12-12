@@ -2,21 +2,183 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Eyescript · Support</title>
-<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Eyescript — Teleprompter that follows your voice</title>
+<meta name="description" content="Eyescript is a teleprompter for iPhone that puts your script right below the camera and follows your voice as you speak.">
+<meta name="theme-color" content="#08090c">
+<meta name="apple-itunes-app" content="app-id=6825674433">
+<meta property="og:title" content="Eyescript — Teleprompter that follows your voice">
+<meta property="og:description" content="Read your script while looking at the lens. The text moves as you speak.">
+<meta property="og:image" content="https://samechp.github.io/eyescript-web/img/en-1-camera.webp">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="landing.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<main>
-<h1>Eyescript</h1>
-<p>A teleprompter for iPhone that shows your script right below the camera and follows your voice as you speak.</p>
-<p lang="es">Teleprompter para iPhone que muestra tu guion justo debajo de la cámara y sigue tu voz mientras hablas.</p>
 
-<h2>Support · Soporte</h2>
-<p>Questions or problems? · ¿Dudas o problemas? <a href="https://github.com/samechp/eyescript-web/issues">github.com/samechp/eyescript-web/issues</a></p>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top"><img src="img/icon.png" alt="" width="30" height="30">Eyescript</a>
+    <nav class="links" aria-label="Sections">
+      <a href="#how" data-i18n="nav.how">How it works</a>
+      <a href="#features" data-i18n="nav.features">Features</a>
+      <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+    </nav>
+    <div class="nav-end">
+      <button class="lang-btn" type="button" id="langBtn" aria-label="Español">ES</button>
+      <a class="btn btn-sm" href="https://apps.apple.com/app/id6825674433" data-i18n="nav.get">Get the app</a>
+    </div>
+  </div>
+</header>
 
-<p><a href="privacy.html">Privacy Policy · Política de privacidad</a><br>
-<a href="terms.html">Terms of Use · Términos de uso</a></p>
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <p class="eyebrow reveal" data-i18n="hero.eyebrow">Teleprompter for iPhone</p>
+      <h1 class="reveal" data-i18n="hero.title">Read your script.<br>Keep your eyes on the lens.</h1>
+      <p class="lead reveal" data-i18n="hero.lead">Eyescript puts your script right below the camera and moves it as you speak. Record videos that look natural, without memorizing a word.</p>
+      <div class="cta reveal">
+        <a class="store" href="https://apps.apple.com/app/id6825674433" aria-label="Download on the App Store">
+          <svg viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.300 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.900zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+          <span><small data-i18n="store.small">Download on the</small>App Store</span>
+        </a>
+        <p class="cta-note" data-i18n="hero.note">Free to download · Pro with 7 days free</p>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="phone"><img data-shot="1-camera" src="img/en-1-camera.webp" width="560" height="1217" alt="Eyescript recording screen with the script panel under the camera"></div>
+    </div>
+  </div>
+</section>
+
+<section class="demo">
+  <div class="wrap">
+    <div class="panel reveal" aria-hidden="true">
+      <p id="demoText"></p>
+    </div>
+    <p class="demo-cap reveal" data-i18n="demo.cap">Words light up as you say them. Skip one and it turns red, so you know where to go back.</p>
+  </div>
+</section>
+
+<section id="how" class="section">
+  <div class="wrap">
+    <h2 class="reveal" data-i18n="how.title">How it works</h2>
+    <ol class="steps">
+      <li class="reveal"><span class="num">1</span><h3 data-i18n="how.1t">Paste your script</h3><p data-i18n="how.1p">Write it or paste it from anywhere. Eyescript detects the language on its own.</p></li>
+      <li class="reveal"><span class="num">2</span><h3 data-i18n="how.2t">Look at the lens</h3><p data-i18n="how.2p">The text sits in a dark panel that blends with the Dynamic Island or the notch, right under the front camera.</p></li>
+      <li class="reveal"><span class="num">3</span><h3 data-i18n="how.3t">Just talk</h3><p data-i18n="how.3p">Speak naturally. The script moves with your voice, even if you slip up or repeat a line. Save the take to Photos.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="screens" class="section screens-sec">
+  <div class="wrap">
+    <h2 class="reveal" data-i18n="screens.title">Inside the app</h2>
+  </div>
+  <div class="shots" tabindex="0" aria-label="Screenshots">
+    <figure class="reveal"><div class="phone"><img loading="lazy" data-shot="4-home" src="img/en-4-home.webp" width="560" height="1217" alt=""></div><figcaption data-i18n="shot.4">Paste your script and start</figcaption></figure>
+    <figure class="reveal"><div class="phone"><img loading="lazy" data-shot="1-camera" src="img/en-1-camera.webp" width="560" height="1217" alt=""></div><figcaption data-i18n="shot.1">Read while looking at the lens</figcaption></figure>
+    <figure class="reveal"><div class="phone"><img loading="lazy" data-shot="2-red" src="img/en-2-red.webp" width="560" height="1217" alt=""></div><figcaption data-i18n="shot.2">Skipped a word? It turns red</figcaption></figure>
+    <figure class="reveal"><div class="phone"><img loading="lazy" data-shot="3-floating" src="img/en-3-floating.webp" width="560" height="1217" alt=""></div><figcaption data-i18n="shot.3">Put your script at eye level</figcaption></figure>
+    <figure class="reveal"><div class="phone"><img loading="lazy" data-shot="5-pro" src="img/en-5-pro.webp" width="560" height="1217" alt=""></div><figcaption data-i18n="shot.5">No limits, 60 FPS and 4K</figcaption></figure>
+  </div>
+</section>
+
+<section id="features" class="section">
+  <div class="wrap">
+    <h2 class="reveal" data-i18n="feat.title">Made for talking to the camera</h2>
+    <div class="grid">
+      <article class="card reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg><h3 data-i18n="feat.1t">Three ways to scroll</h3><p data-i18n="feat.1p"><b>Voice</b> follows what you say, <b>Auto</b> moves at the speed you choose, and <b>Manual</b> lets you drag the text with your finger.</p></article>
+      <article class="card reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7"/><circle cx="18" cy="17" r="3"/></svg><h3 data-i18n="feat.2t">Mistakes in red</h3><p data-i18n="feat.2p">Words you skip or change stay red. Tap one to jump back there. Going to improvise? Turn it off.</p></article>
+      <article class="card reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="9" width="14" height="7" rx="3"/><path d="M12 3v3M12 19v2"/></svg><h3 data-i18n="feat.3t">Panel at eye level</h3><p data-i18n="feat.3p">Press and hold the text and drag it wherever you want. A narrower panel keeps your eyes closer to the lens.</p></article>
+      <article class="card reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM6 11a6 6 0 0 0 12 0M12 17v4"/></svg><h3 data-i18n="feat.4t">Works offline</h3><p data-i18n="feat.4p">It uses Apple's speech recognition, on the iPhone itself whenever your device supports it.</p></article>
+      <article class="card reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg><h3 data-i18n="feat.5t">Review every take</h3><p data-i18n="feat.5p">Watch it, retake it, save it to Photos or share it. Add a countdown before you start.</p></article>
+      <article class="card reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v6a5 5 0 0 0 10 0V4"/><path d="M5 20h14"/></svg><h3 data-i18n="feat.6t">Hands-free start</h3><p data-i18n="feat.6p">Start and stop with the volume buttons, your AirPods or a Bluetooth shutter.</p></article>
+      <article class="card reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><h3 data-i18n="feat.7t">Private by design</h3><p data-i18n="feat.7p">No accounts, no servers, no tracking. Your scripts and videos stay on your iPhone.</p></article>
+      <article class="card reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><h3 data-i18n="feat.8t">Your language</h3><p data-i18n="feat.8p">Write in English, Spanish or any language Apple's dictation supports. The app is in English and Spanish.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" class="section">
+  <div class="wrap">
+    <h2 class="reveal" data-i18n="price.title">Start free. Go Pro when you need more.</h2>
+    <div class="plans">
+      <div class="plan reveal">
+        <h3 data-i18n="price.free">Free</h3>
+        <p class="amount">$0</p>
+        <ul>
+          <li data-i18n="price.f1">All three modes and voice tracking</li>
+          <li data-i18n="price.f2">Takes up to 1 minute</li>
+          <li data-i18n="price.f3">Up to 1080p at 30 FPS</li>
+          <li data-i18n="price.f4">Small watermark on videos</li>
+        </ul>
+      </div>
+      <div class="plan pro reveal">
+        <h3>Eyescript Pro</h3>
+        <p class="amount">$29.99<span data-i18n="price.year">/year</span></p>
+        <p class="alt" data-i18n="price.alt">7 days free · or $4.99/month</p>
+        <ul>
+          <li data-i18n="price.p1">Unlimited recording length</li>
+          <li data-i18n="price.p2">4K and 60 FPS, when your iPhone supports them</li>
+          <li data-i18n="price.p3">No watermark</li>
+          <li data-i18n="price.p4">Family plan: Pro for up to 6 people with Family Sharing</li>
+        </ul>
+        <a class="btn" href="https://apps.apple.com/app/id6825674433" data-i18n="price.cta">Try 7 days free</a>
+      </div>
+    </div>
+    <p class="fine reveal" data-i18n="price.fine">Prices in US dollars; the App Store shows the price for your country. Subscriptions renew automatically. Cancel anytime in your iPhone Settings.</p>
+  </div>
+</section>
+
+<section id="faq" class="section">
+  <div class="wrap narrow">
+    <h2 class="reveal" data-i18n="faq.title">Questions</h2>
+    <details class="reveal"><summary data-i18n="faq.1q">Does it need an internet connection?</summary><p data-i18n="faq.1p">Usually not. Recognition runs on the iPhone when your device and language allow it; the app tells you if it is listening offline. If it isn't, turn on Dictation in Settings → General → Keyboard.</p></details>
+    <details class="reveal"><summary data-i18n="faq.2q">Are my videos or my voice uploaded anywhere?</summary><p data-i18n="faq.2p">No. Eyescript has no servers. Videos stay on your iPhone and only go to Photos when you save them. Your voice is used only to follow the script.</p></details>
+    <details class="reveal"><summary data-i18n="faq.3q">What if I go off script?</summary><p data-i18n="faq.3p">Keep talking: Eyescript picks you up again when you return to the text. Skipped words stay red so you can tap them and go back. If you plan to improvise, turn off red marks or use Auto or Manual mode.</p></details>
+    <details class="reveal"><summary data-i18n="faq.4q">Which iPhones does it work on?</summary><p data-i18n="faq.4p">Any iPhone with iOS 17 or later. The panel adapts to the Dynamic Island, the notch or a classic screen, and only the video qualities your iPhone supports are shown.</p></details>
+    <details class="reveal"><summary data-i18n="faq.5q">How do I cancel Pro?</summary><p data-i18n="faq.5p">Subscriptions are handled by Apple. Open Settings → your name → Subscriptions on your iPhone. If you cancel during the free week, you won't be charged.</p></details>
+    <details class="reveal"><summary data-i18n="faq.6q">I changed phones. How do I get Pro back?</summary><p data-i18n="faq.6p">Sign in with the same Apple ID, open the Pro screen and tap Restore purchases.</p></details>
+  </div>
+</section>
+
+<section id="about" class="section about">
+  <div class="wrap narrow">
+    <h2 class="reveal" data-i18n="about.title">About</h2>
+    <p class="reveal" data-i18n="about.p">Eyescript is made by Samuel Echeverría, an independent developer. It does one thing: help you talk to the camera with confidence. No ads, no accounts, no data collection.</p>
+    <p class="reveal" id="support"><span data-i18n="about.support">Questions, ideas or problems?</span> <a href="https://github.com/samechp/eyescript-web/issues" data-i18n="about.contact">Write to us</a>.</p>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <img class="reveal" src="img/icon.png" alt="" width="72" height="72">
+    <h2 class="reveal" data-i18n="final.title">Your next video, looking at the lens.</h2>
+    <a class="store reveal" href="https://apps.apple.com/app/id6825674433" aria-label="Download on the App Store">
+      <svg viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.300 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.900zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+      <span><small data-i18n="store.small">Download on the</small>App Store</span>
+    </a>
+  </div>
+</section>
+
 </main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span class="brand small"><img src="img/icon.png" alt="" width="22" height="22">Eyescript</span>
+    <nav aria-label="Legal">
+      <a href="privacy.html" data-i18n="foot.privacy">Privacy</a>
+      <a href="terms.html" data-i18n="foot.terms">Terms</a>
+      <a href="support.html" data-i18n="foot.support">Support</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="landing.js"></script>
 </body>
 </html>

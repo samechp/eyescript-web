@@ -1,14 +1,15 @@
-/* Landing de Eyescript. Las páginas legales siguen usando style.css. */
+/* Landing de Eyescript. Colores sacados de la app (Theme.swift, siempre en modo oscuro). Las páginas legales usan style.css. */
 :root {
-  --bg: #08090c;
+  --bg: #0e0f13;          /* eyescriptInk */
   --bg2: #0e1117;
   --card: #12151c;
   --line: #222734;
   --text: #f1f3f7;
   --muted: #9aa1b0;
-  --accent: #79a6e0;
-  --accent-ink: #0b1626;
-  --red: #ef7f7f;
+  --accent: #6e9bd6;      /* eyescriptAccent */
+  --accent-light: #9dbde6; /* eyescriptAccentLight */
+  --accent-ink: #0e0f13;
+  --red: #f08a8a;         /* eyescriptMissed */
   --ease: cubic-bezier(.22,.61,.36,1);
 }
 
@@ -35,7 +36,7 @@ p { margin: 0; }
 /* Barra superior */
 .nav {
   position: sticky; top: 0; z-index: 10;
-  background: rgba(8, 9, 12, .72);
+  background: rgba(14, 15, 19, .72);
   backdrop-filter: saturate(160%) blur(16px);
   -webkit-backdrop-filter: saturate(160%) blur(16px);
   border-bottom: 1px solid rgba(255,255,255,.06);
@@ -62,7 +63,7 @@ p { margin: 0; }
   font-weight: 650; border-radius: 999px; padding: 12px 22px;
   transition: transform .25s var(--ease), background .25s;
 }
-.btn:hover { text-decoration: none; background: #8db5ea; transform: translateY(-1px); }
+.btn:hover { text-decoration: none; background: var(--accent-light); transform: translateY(-1px); }
 .btn-sm { font-size: 14px; padding: 8px 16px; }
 
 /* Botón App Store */
@@ -71,7 +72,7 @@ p { margin: 0; }
   background: #fff; color: #000; border-radius: 14px; padding: 10px 22px 10px 18px;
   transition: transform .25s var(--ease), box-shadow .25s;
 }
-.store:hover { text-decoration: none; transform: translateY(-2px); box-shadow: 0 10px 30px rgba(121,166,224,.25); }
+.store:hover { text-decoration: none; transform: translateY(-2px); box-shadow: 0 10px 30px rgba(110,155,214,.25); }
 .store svg { width: 26px; height: 30px; }
 .store span { display: flex; flex-direction: column; font-size: 21px; font-weight: 600; line-height: 1.05; letter-spacing: -.01em; }
 .store small { font-size: 11px; font-weight: 500; letter-spacing: 0; }
@@ -80,11 +81,11 @@ p { margin: 0; }
 .hero { position: relative; overflow: hidden; padding: 72px 0 40px; }
 .hero::before {
   content: ""; position: absolute; inset: -20% -10% auto; height: 760px; pointer-events: none;
-  background: radial-gradient(ellipse 60% 55% at 70% 35%, rgba(58, 94, 150, .38), transparent 70%),
-              radial-gradient(ellipse 50% 40% at 15% 10%, rgba(40, 60, 100, .25), transparent 70%);
+  background: radial-gradient(ellipse 60% 55% at 70% 35%, rgba(43, 74, 120, .45), transparent 70%),  /* brillos de GlowBackground */
+              radial-gradient(ellipse 50% 40% at 15% 10%, rgba(31, 59, 94, .5), transparent 70%);
 }
 .hero-in { position: relative; display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: 48px; }
-.eyebrow { color: var(--accent); font-weight: 600; font-size: 15px; margin-bottom: 18px; }
+.eyebrow { color: var(--accent-light); font-weight: 600; font-size: 15px; margin-bottom: 18px; }
 .hero h1 { font-size: clamp(38px, 5.6vw, 64px); line-height: 1.05; letter-spacing: -.028em; }
 .lead { color: var(--muted); font-size: clamp(17px, 1.6vw, 20px); margin: 22px 0 34px; max-width: 520px; }
 .cta-note { color: var(--muted); font-size: 14px; margin-top: 14px; }
@@ -118,7 +119,7 @@ p { margin: 0; }
 .steps li { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 28px; }
 .num {
   display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%;
-  background: rgba(121,166,224,.14); color: var(--accent); font-weight: 700; font-size: 15px; margin-bottom: 18px;
+  background: rgba(110,155,214,.14); color: var(--accent); font-weight: 700; font-size: 15px; margin-bottom: 18px;
 }
 .steps p, .card p { color: var(--muted); font-size: 15.5px; margin-top: 8px; }
 
@@ -148,10 +149,10 @@ p { margin: 0; }
 #pricing h2 { text-align: center; }
 .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 860px; margin: 0 auto; }
 .plan { background: var(--card); border: 1px solid var(--line); border-radius: 26px; padding: 32px; display: flex; flex-direction: column; }
-.plan.pro { border-color: rgba(121,166,224,.5); background: linear-gradient(180deg, #151c2a, var(--card) 60%); }
+.plan.pro { border-color: rgba(110,155,214,.5); background: linear-gradient(180deg, #151c2a, var(--card) 60%); }
 .amount { font-size: 42px; font-weight: 700; letter-spacing: -.03em; margin-top: 14px; }
 .amount span { font-size: 17px; font-weight: 500; color: var(--muted); letter-spacing: 0; }
-.alt { color: var(--accent); font-size: 15px; }
+.alt { color: var(--accent-light); font-size: 15px; }
 .plan ul { list-style: none; padding: 0; margin: 22px 0 28px; flex: 1; }
 .plan li { position: relative; padding-left: 28px; margin: 10px 0; color: var(--muted); font-size: 15.5px; }
 .plan li::before {
